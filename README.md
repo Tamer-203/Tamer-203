@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050510,50:0066ff,100:050510&height=200&section=header&text=Temo&fontSize=70&fontColor=00aaff&fontAlignY=38&desc=AI%20Engineer%20%7C%20Systems%20Architect%20%7C%20Founder%20%40%20AgenticsHub&descAlignY=58&descSize=15&descColor=445566" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050510,50:0066ff,100:050510&height=200&section=header&text=Tamer&fontSize=70&fontColor=00aaff&fontAlignY=38&desc=AI%20Engineer%20%7C%20Systems%20Architect%20%7C%20Founder%20%40%20AgenticsHub&descAlignY=58&descSize=15&descColor=445566" width="100%"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=1000&color=0088FF&center=true&vCenter=true&width=650&lines=Building+AI+systems+that+never+sleep;Telegram+ERPs.+AI+agents.+Full+automation;GCC+%26+Western+markets;agenticshub.io" alt="Typing SVG"/>
@@ -21,7 +21,7 @@
 ╔══════════════════════════════════════════════════════════════╗
 ║                      SYSTEM PROFILE                          ║
 ╠══════════════════════════════════════════════════════════════╣
-║  USER     →  Temo                                            ║
+║  USER     →  Tamer                                           ║
 ║  ROLE     →  AI Systems Engineer & Founder                   ║
 ║  COMPANY  →  AgenticsHub [ agenticshub.io ]                  ║
 ║  STACK    →  LLMs · Agents · Automation · ERP · RAG          ║
