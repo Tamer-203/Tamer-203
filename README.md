@@ -1,144 +1,140 @@
 <div align="center">
 
-<!-- Animated Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:00ff88,100:0d0d0d&height=200&section=header&text=Tamer&fontSize=70&fontColor=00ff88&fontAlignY=38&desc=Building%20AI%20Systems%20That%20Replace%20Human%20Bottlenecks&descAlignY=58&descSize=16&descColor=888888" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050510,50:0066ff,100:050510&height=200&section=header&text=Temo&fontSize=70&fontColor=00aaff&fontAlignY=38&desc=AI%20Engineer%20%7C%20Systems%20Architect%20%7C%20Founder%20%40%20AgenticsHub&descAlignY=58&descSize=15&descColor=445566" width="100%"/>
 
-<!-- Typing Animation -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=00FF88&center=true&vCenter=true&width=600&lines=AI+Agent+Engineer;ERP+%26+Automation+Architect;Founder+%40+AgenticsHub;Building+systems+that+work+while+you+sleep" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=1000&color=0088FF&center=true&vCenter=true&width=650&lines=Building+AI+systems+that+never+sleep;Telegram+ERPs.+AI+agents.+Full+automation;GCC+%26+Western+markets;agenticshub.io" alt="Typing SVG"/>
 </a>
 
 <br/><br/>
 
-<!-- Social Badges -->
-[![Website](https://img.shields.io/badge/agenticshub.io-00FF88?style=for-the-badge&logo=safari&logoColor=black)](https://agenticshub.io)
+[![Website](https://img.shields.io/badge/agenticshub.io-0066FF?style=for-the-badge&logo=safari&logoColor=white)](https://agenticshub.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-LINKEDIN)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR@EMAIL.COM)
+[![Email](https://img.shields.io/badge/Email-0066FF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR@EMAIL.COM)
+[![Opero](https://img.shields.io/badge/opero.tech-050510?style=for-the-badge&logo=telegram&logoColor=0088ff)](https://opero.tech)
 
 </div>
 
 ---
 
-## `> whoami`
-
-```bash
-$ cat profile.json
-{
-  "name": "Tamer",
-  "role": "AI Systems Engineer & Founder",
-  "company": "AgenticsHub — agenticshub.io",
-  "focus": [
-    "AI Agents that replace customer service teams",
-    "ERP systems with zero UI (Telegram-native)",
-    "Workflow automation via n8n & LLMs",
-    "RAG systems & knowledge base assistants"
-  ],
-  "markets": ["🇸🇦 KSA", "🇦🇪 UAE", "🇰🇼 Kuwait", "🇺🇸 US", "🇬🇧 UK"],
-  "status": "open_to_work: false — building"
-}
+```
+╔══════════════════════════════════════════════════════════════╗
+║                      SYSTEM PROFILE                          ║
+╠══════════════════════════════════════════════════════════════╣
+║  USER     →  Temo                                            ║
+║  ROLE     →  AI Systems Engineer & Founder                   ║
+║  COMPANY  →  AgenticsHub [ agenticshub.io ]                  ║
+║  STACK    →  LLMs · Agents · Automation · ERP · RAG          ║
+║  MARKETS  →  🇸🇦 KSA  🇦🇪 UAE  🇰🇼 Kuwait  🇺🇸 US  🇬🇧 UK       ║
+║  STATUS   →  [ BUILDING ]                                    ║
+╚══════════════════════════════════════════════════════════════╝
 ```
 
 ---
 
-## `> ls ./projects`
+## `> ./projects --list --deployed`
 
-<div align="center">
-
-### ⚡ Opero — Zero-UI ERP via Telegram
-
-</div>
-
-> A fully operational ERP that runs **entirely inside a Telegram chat** — no dashboards, no software to install. Business owners manage invoices, operations, and reporting just by sending messages.
-
-**Results delivered:**
-- 🔻 `-100%` manual data entry — completely eliminated
-- ⏱️ `35 hours/week` reclaimed from admin work
-
-[![Visit](https://img.shields.io/badge/Live_Product-opero.tech-00FF88?style=for-the-badge&logo=telegram&logoColor=black)](https://opero.tech)
+```bash
+$ ls -la ./deployed/
+```
 
 ---
 
-<div align="center">
+### `[01]` Opero — Zero-UI ERP via Telegram
 
-### 🤖 Customer Service AI Agent — Full Replacement System
+```diff
++ STATUS: LIVE @ opero.tech
++ TYPE  : Telegram-native ERP — no dashboard, no training
++ RESULT: -100% manual data entry | 35 hrs/week reclaimed
+```
 
-</div>
+> Business owners run their entire operation by **just sending messages** in Telegram.
+> Invoices, order tracking, operational reporting — all automated, all conversational.
 
-> AI agents that don't **assist** customer service teams — they **replace** them. Deployed across 3 live businesses: a pharmacy, a restaurant, and a courses center.
-
-**Results delivered:**
-- ✅ `95%` of all customer service workload automated
-- ⚡ `< 2s` response time, 24/7 — no human needed for routine queries
-
----
-
-<div align="center">
-
-### 📊 CFO Bot — Automated Finance Desk
-
-</div>
-
-> An automated financial reporting system that eliminates manual finance work entirely — generating P&L reports, tracking performance, and delivering financial intelligence automatically.
-
-**Results delivered:**
-- 📈 `99.9%` report accuracy
-- 💰 `$4,200/month` saved per client
+[![opero.tech](https://img.shields.io/badge/→_opero.tech-050510?style=flat-square&logo=telegram&logoColor=0088ff&labelColor=050510)](https://opero.tech)
 
 ---
 
-## `> cat ./stack.txt`
+### `[02]` Customer Service AI Agent
 
-<div align="center">
+```diff
++ STATUS: LIVE — 3 deployments (pharmacy · restaurant · courses center)
++ TYPE  : Full CS replacement — not assistance, replacement
++ RESULT: 95% of CS workload automated | <2s response | 24/7
+```
 
-**AI & Agents**
-
-![Python](https://img.shields.io/badge/Python-0d0d0d?style=for-the-badge&logo=python&logoColor=00FF88)
-![LangChain](https://img.shields.io/badge/LangChain-0d0d0d?style=for-the-badge&logo=chainlink&logoColor=00FF88)
-![OpenAI](https://img.shields.io/badge/OpenAI-0d0d0d?style=for-the-badge&logo=openai&logoColor=00FF88)
-![Anthropic](https://img.shields.io/badge/Anthropic-0d0d0d?style=for-the-badge&logo=anthropic&logoColor=00FF88)
-
-**Automation & Infra**
-
-![n8n](https://img.shields.io/badge/n8n-0d0d0d?style=for-the-badge&logo=n8n&logoColor=00FF88)
-![Telegram](https://img.shields.io/badge/Telegram_Bots-0d0d0d?style=for-the-badge&logo=telegram&logoColor=00FF88)
-![WhatsApp](https://img.shields.io/badge/WhatsApp_API-0d0d0d?style=for-the-badge&logo=whatsapp&logoColor=00FF88)
-![Docker](https://img.shields.io/badge/Docker-0d0d0d?style=for-the-badge&logo=docker&logoColor=00FF88)
-
-**Backend & Data**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-0d0d0d?style=for-the-badge&logo=fastapi&logoColor=00FF88)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d0d0d?style=for-the-badge&logo=postgresql&logoColor=00FF88)
-![Supabase](https://img.shields.io/badge/Supabase-0d0d0d?style=for-the-badge&logo=supabase&logoColor=00FF88)
-![Redis](https://img.shields.io/badge/Redis-0d0d0d?style=for-the-badge&logo=redis&logoColor=00FF88)
-
-</div>
+> Trained on each business. Handles all inquiries, bookings, FAQs, and follow-ups.
+> Human agents only touch what's genuinely complex.
 
 ---
 
-## `> github --stats`
+### `[03]` CFO Bot — Automated Finance Desk
+
+```diff
++ STATUS: LIVE — e-commerce deployment
++ TYPE  : Automated financial reporting & analysis system
++ RESULT: 99.9% report accuracy | $4,200/month saved per client
+```
+
+> Eliminates manual finance work entirely. P&L, performance tracking,
+> financial intelligence — delivered automatically, zero accountant needed.
+
+---
+
+## `> cat tech_stack.conf`
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=1tenogs&show_icons=true&theme=chartreuse-dark&bg_color=0d0d0d&border_color=00ff88&icon_color=00ff88&title_color=00ff88&text_color=888888&hide_border=false&count_private=true"/>
+**[ AI & AGENTS ]**
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=1tenogs&layout=compact&theme=chartreuse-dark&bg_color=0d0d0d&border_color=00ff88&title_color=00ff88&text_color=888888"/>
+![Python](https://img.shields.io/badge/Python-050510?style=for-the-badge&logo=python&logoColor=0088ff)
+![LangChain](https://img.shields.io/badge/LangChain-050510?style=for-the-badge&logo=chainlink&logoColor=0088ff)
+![OpenAI](https://img.shields.io/badge/OpenAI-050510?style=for-the-badge&logo=openai&logoColor=0088ff)
+![Anthropic](https://img.shields.io/badge/Anthropic_Claude-050510?style=for-the-badge&logo=anthropic&logoColor=0088ff)
 
-</div>
+**[ AUTOMATION ]**
 
-<div align="center">
+![n8n](https://img.shields.io/badge/n8n-050510?style=for-the-badge&logo=n8n&logoColor=0088ff)
+![Telegram](https://img.shields.io/badge/Telegram_API-050510?style=for-the-badge&logo=telegram&logoColor=0088ff)
+![WhatsApp](https://img.shields.io/badge/WhatsApp_API-050510?style=for-the-badge&logo=whatsapp&logoColor=0088ff)
+![Make](https://img.shields.io/badge/Make-050510?style=for-the-badge&logo=make&logoColor=0088ff)
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=1tenogs&bg_color=0d0d0d&color=00ff88&line=00ff88&point=ffffff&area=true&hide_border=false" width="100%"/>
+**[ BACKEND & INFRA ]**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-050510?style=for-the-badge&logo=fastapi&logoColor=0088ff)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-050510?style=for-the-badge&logo=postgresql&logoColor=0088ff)
+![Supabase](https://img.shields.io/badge/Supabase-050510?style=for-the-badge&logo=supabase&logoColor=0088ff)
+![Docker](https://img.shields.io/badge/Docker-050510?style=for-the-badge&logo=docker&logoColor=0088ff)
 
 </div>
 
 ---
 
+## `> github --stats --user=Temo-203`
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:00ff88,100:0d0d0d&height=100&section=footer" width="100%"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Temo-203&show_icons=true&theme=dark&bg_color=050510&border_color=0066ff&icon_color=0088ff&title_color=0088ff&text_color=445577&hide_border=false&count_private=true"/>
 
-**"We don't build generic software. We build systems that solve a specific operational problem and deliver measurable ROI."**
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Temo-203&layout=compact&theme=dark&bg_color=050510&border_color=0066ff&title_color=0088ff&text_color=445577"/>
 
-[![agenticshub.io](https://img.shields.io/badge/→_agenticshub.io-00FF88?style=for-the-badge)](https://agenticshub.io)
+</div>
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Temo-203&bg_color=050510&color=0088ff&line=0066ff&point=ffffff&area=true&hide_border=false" width="100%"/>
+
+</div>
+
+---
+
+<div align="center">
+
+```
+[ WE DON'T BUILD GENERIC SOFTWARE ]
+[ WE BUILD SYSTEMS THAT SOLVE A SPECIFIC PROBLEM AND DELIVER ROI ]
+```
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050510,50:0066ff,100:050510&height=100&section=footer" width="100%"/>
 
 </div>
